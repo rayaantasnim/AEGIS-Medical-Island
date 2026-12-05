@@ -4,13 +4,15 @@
 
 **Authorized by Rayaan Tasnim** | _Powered by the IDAI Universe Core Framework (v2026.4)_
 
+> **📌 Disclaimer & Project Scope:** This project is created strictly for **educational and creative showcase purposes**. Everything described herein—including the sanctuary, medical protocols, and jurisdictional framework—is entirely fictional and imaginative, with no real-world clinical application or negative intent. From a technical standpoint, this front-end project is built using **pure, raw HTML5, CSS3, and vanilla JavaScript**, enhanced with **Tailwind CSS** and **GSAP** configurations for layout and motion design.
+
 ---
 
 ## 🗺️ Executive Overview & Philosophy
 
-**AEGIS Island Medical** is the world’s first completely self-sustaining, ultra-luxury private medical sanctuary and sovereign destination operating under the absolute legal jurisdiction of the **IDAI Sovereign Nation**. Discarding traditional reactive emergency hospital frameworks, the archipelago operates as an elite, heavily fortified haven engineered exclusively for high-precision computational biology, predictive artificial intelligence diagnostics, comprehensive molecular full-body mapping, and deep neuro-psychological rejuvenation.
+**AEGIS Island Medical** is a conceptual, self-sustaining luxury private medical sanctuary and sovereign destination set within the fictional jurisdiction of the **IDAI Sovereign Nation**. Moving away from traditional reactive emergency hospital frameworks, this imaginative archipelago is designed as an advanced haven engineered for computational biology, predictive artificial intelligence diagnostics, comprehensive molecular full-body mapping, and neuro-psychological rejuvenation.
 
-Built for global VIPs, heads of state, and ultra-high-net-worth individuals, the entire ecosystem balances cutting-edge cybernetic defense networks with serene, biophilic architectural elements across a multi-island infrastructure.
+Envisioned for global VIPs, heads of state, and ultra-high-net-worth individuals, the entire ecosystem balances futuristic cybernetic defense concepts with serene, biophilic architectural elements across a multi-island infrastructure.
 
 ---
 
@@ -87,10 +89,11 @@ Garments and wearable instruments used across the island function as active, non
 
 ## 💻 Tech Stack & UI/UX Governance Standards
 
-The project’s front-end representation is governed by strict premium design rules to align with an elite, dark-mode aesthetic:
+Built purely with **raw HTML5, CSS3, and JavaScript** alongside **Tailwind CSS** and **GSAP** configurations, the project’s front-end representation is governed by strict premium design rules to align with an elite, dark-mode aesthetic:
 
+- **Core Technologies:** Pure HTML5 semantic markup, custom CSS3 styling, vanilla JavaScript logic, **Tailwind CSS** utility classes, and **GSAP (GreenSock Animation Platform)** for smooth, controlled transitions.
 - **Color Palette:** Deep Obsidian, Matte Charcoal, Platinum Silver, Brushed Chrome, and Fine 24K Gold accents.
-- **Language & Typography:** Locked entirely to high-end English typography. No language selectors, theme toggles, or flashing animations are permitted.
+- **Language & Typography:** Locked entirely to high-end English typography. No language selectors, theme toggles, or distracting flashing animations are permitted.
 - **Navigation Architecture:** Text-based anchor links are completely hidden from the primary viewport to eliminate clutter. Navigation relies on a minimalist luxury **Hamburger Toggle Icon** that triggers a full-screen overlay drawer displaying a dynamic responsive matrix card layout:
   - _Desktop VIEW:_ Clean 3×3 Grid Matrix Card layout.
   - _Tablet VIEW:_ Symmetrical 2×2 Grid Card layout.
@@ -100,12 +103,12 @@ The project’s front-end representation is governed by strict premium design ru
 
 ---
 
-## 📑 Financial Settlement Protocols
+## 📑 Financial Settlement Protocols (Fictional Concept)
 
-- **Cash on Delivery / Arrival:** In strict compliance with IDAI sovereign law, all luxury healthcare expenses, premium transit fees, and residential bills must be settled in full before departure via a verified cash delivery network at the Main Lobby portal.
+- **Cash on Delivery / Arrival:** Within the fictional IDAI sovereign framework, luxury healthcare expenses, premium transit fees, and residential bills are settled before departure via a verified cash delivery network at the Main Lobby portal.
 - **Dynamic Care Surcharge:** The registration wizard dynamically scales invoicing by introducing a specialized medical-hospitality surcharge ranging from **$1,000 USD to a $10,000 USD maximum cap** if any secondary co-guest is flagged as having specialized behavioral, cognitive, or advanced physical care requirements.
 - **Absolute Compliance Enforcement:** Violations of the strict internal non-disclosure agreement (NDA), attempts to smuggle recording devices, or driving unauthorized imports on the zero-emission Marina Ring Road result in immediate reservation cancellation, zero-refund forfeiture, and immediate escort to the sovereign borders by the Tactical Police.
 
 ---
 
-_Copyright © 2026 AEGIS Island Medical. Authorized By Rayaan Tasnim. Powered by IDAI Universe._
+_Copyright © 2026 AEGIS Island Medical. Authorized By Rayaan Tasnim. Powered by IDAI Universe. (Educational & Creative Concept Project)_
